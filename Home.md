@@ -3,7 +3,13 @@
 MathSciNet Robot is a scrapper of MathScinet to get publication information from the webpage. 
 
 ### Installation
-
+Python packages   
+```
+    pip install BeautifulSoup
+    pip install pickle
+    pip install pyprind
+    pip install scrapy
+```
 ### Example
 
 ### Reference
